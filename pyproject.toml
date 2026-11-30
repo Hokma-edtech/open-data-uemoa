@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uemoa-data"
+version = "0.1.0"
+description = "Données macroéconomiques publiques de l'UEMOA (Banque mondiale, FMI) et notebooks pédagogiques reproductibles"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hokma Académie" }]
+dependencies = ["httpx>=0.27"]
+
+[project.optional-dependencies]
+notebooks = ["pandas>=2.1", "matplotlib>=3.8", "jupyter"]
+test = ["pytest>=8", "pandas>=2.1", "matplotlib>=3.8", "nbmake>=1.5", "ipykernel"]
+
+[project.urls]
+Homepage = "https://academie.hokma.ci"
+Formation = "https://academie.hokma.ci/parcours/donnees-reelles-economie-ouest-africaine"
+
+[tool.setuptools.packages.find]
+where = ["src"]

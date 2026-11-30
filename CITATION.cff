@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ces notebooks ou cette bibliothèque, merci de les citer ainsi que la source des données (Banque mondiale, CC BY 4.0)."
+title: "open-data-uemoa : données macroéconomiques publiques de l'UEMOA et notebooks pédagogiques reproductibles"
+type: software
+authors:
+  - name: "Hokma Académie"
+    website: "https://academie.hokma.ci"
+version: 0.1.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/Hokma-edtech/open-data-uemoa"
+url: "https://academie.hokma.ci/parcours/donnees-reelles-economie-ouest-africaine"
+keywords: [UEMOA, WAEMU, macroeconomics, open data, World Bank, IMF, data science, education, Côte d'Ivoire]
+references:
+  - type: database
+    title: "World Development Indicators"
+    authors: [{ name: "World Bank" }]
+    url: "https://datacatalog.worldbank.org/dataset/world-development-indicators"
+    license: CC-BY-4.0
